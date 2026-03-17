@@ -1,0 +1,2 @@
+ALTER TABLE book
+    MODIFY COLUMN cover_page LONGTEXT;
